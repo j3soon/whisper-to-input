@@ -263,6 +263,8 @@ class MainActivity : AppCompatActivity() {
                                 endpointEditText.setText(getString(R.string.settings_option_openai_api_default_endpoint))
                                 val modelEditText: EditText = findViewById<EditText>(R.id.field_model)
                                 modelEditText.setText(getString(R.string.settings_option_openai_api_default_model))
+                                val languageCodeEditText: EditText = findViewById<EditText>(R.id.field_language_code)
+                                languageCodeEditText.setText(getString(R.string.settings_option_openai_api_default_language))
                             } else if (selectedItem == getString(R.string.settings_option_whisper_asr_webservice)) {
                                 val endpointEditText: EditText = findViewById<EditText>(R.id.field_endpoint)
                                 if (endpointEditText.text.isEmpty() ||
